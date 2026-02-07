@@ -1,93 +1,92 @@
 # GPT-5.3 Codex Cinematic Showcase
 
-A cinematic, single-page website presenting GPT-5.3 Codex as a frontier agentic collaborator, with official evaluation highlights and role-based use cases.
+A cinematic multi-page website presenting GPT-5.3 Codex with official evaluation evidence, role-based use cases, and a source-verified narrative.
 
 ## Overview
 
-This project is a static HTML/CSS site designed for fast loading and easy hosting.
+This project is a static HTML/CSS experience designed for fast loading and GitHub Pages style hosting.
 
-It includes:
-- A neo-noir visual style (dark gradients, glow accents, cinematic motion)
-- Official GPT-5.3-Codex benchmark snapshot table
-- Role-based use cases (Engineering, Product, Design/Frontend, Data/Analytics)
-- Workflow section for practical collaboration (Frame -> Execute -> Verify -> Deliver)
-- Source links and benchmark timestamp notes
+Highlights:
+- Neo-noir visual direction with subtle animated artifacts
+- Official GPT-5.3-Codex benchmark snapshot
+- Role-based scenario pages for practical team usage
+- Smart redirects from legacy hash links to dedicated pages
+
+## Page Map
+
+- `index.html` (Home + Workflow)
+- `evals.html` (Benchmark comparison and key takeaways)
+- `use-cases.html` (Role-based scenarios)
+- `sources.html` (Official references + attributions)
 
 ## Features
 
-- Cinematic hero with animated stat counters
-- Semantic benchmark comparison table with mobile horizontal scroll support
-- Staggered reveal animations using Intersection Observer
-- Subtle parallax spotlight effects
-- Reduced motion support via `prefers-reduced-motion`
-- Keyboard-visible focus states for accessibility
-- No framework, no bundler, no API dependencies
+- Cinematic hero layouts with local SVG imagery
+- Visual artifact layers (`grid`, `scanlines`, `HUD`, `signal-wave`)
+- Redirect contract on Home:
+- `index.html#evals` -> `./evals.html`
+- `index.html#use-cases` -> `./use-cases.html`
+- `index.html#sources` -> `./sources.html`
+- `index.html#workflow` stays on Home
+- Accessible focus states and reduced-motion behavior
+- No framework and no external runtime JavaScript dependencies
 
 ## Tech Stack
 
-- `index.html`
+- `index.html`, `evals.html`, `use-cases.html`, `sources.html`
 - `styles.css`
-- Minimal inline JavaScript (for reveal/counter/parallax behavior)
-- Google Fonts (`Sora`, `IBM Plex Mono`)
+- Minimal inline JavaScript for reveal/counter/parallax and redirects
+- Google Fonts: `Sora`, `IBM Plex Mono`
 
 ## Project Structure
 
 ```text
 .
 |- index.html
+|- evals.html
+|- use-cases.html
+|- sources.html
 |- styles.css
 |- README.md
+|- assets/
+   |- images/
+      |- hero-lab.svg
+      |- evals-console.svg
+      |- use-engineer.svg
+      |- use-product.svg
+      |- use-design-data.svg
+   |- artifacts/
+      |- grid.svg
+      |- scanlines.svg
+      |- hud-corners.svg
+      |- signal-wave.svg
 ```
-
-## Run Locally
-
-### Option 1: Open directly
-Open `index.html` in your browser.
-
-### Option 2: Local server (recommended)
-
-```powershell
-cd "c:\Users\MD ATHAR\Desktop\gpt5.3-codex"
-python -m http.server 5173
-```
-
-Then open:
-
-`http://localhost:5173`
-
-Stop with `Ctrl + C`.
-
-## Deploy
-
-You can host this on any static host:
-- GitHub Pages
-- Netlify
-- Vercel (static)
-- Cloudflare Pages
-
-Since this is a static site, deployment is just publishing `index.html` and `styles.css`.
 
 ## Content Notes
 
-The evaluations shown in the website were entered from official OpenAI pages and presented as a snapshot.
-
-Primary sources referenced in the site:
+Benchmark values are presented as a snapshot (As of February 5, 2026) and sourced from official OpenAI pages:
 - https://openai.com/index/introducing-gpt-5-3-codex/
 - https://openai.com/index/introducing-upgrades-to-codex/
 - https://openai.com/index/introducing-codex/
 
+## Asset Attribution
+
+Image assets in `assets/images/` are custom OpenAI-adjacent project-generated SVG files:
+- `hero-lab.svg`
+- `evals-console.svg`
+- `use-engineer.svg`
+- `use-product.svg`
+- `use-design-data.svg`
+
+These visuals are original project assets and are not official OpenAI artwork.
+
+Artifact files in `assets/artifacts/` are also custom project-generated SVG assets.
+
 ## Accessibility and UX
 
-- Focus outlines are enabled for keyboard navigation
-- Table container is focusable for easier keyboard scrolling on small screens
-- Motion is reduced automatically when user system preferences request reduced motion
-
-## Customization
-
-To customize quickly:
-- Update copy/content in `index.html`
-- Adjust theme variables in `styles.css` under `:root`
-- Tweak motion intensity in the script and keyframes
+- Visible keyboard focus styles
+- Focusable benchmark table wrapper for keyboard scrolling on smaller screens
+- `prefers-reduced-motion` handling for animations/parallax
 
 ## License
 

@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>GPT-5.3 Codex | Use Cases</title>
+  <meta name="description" content="Role-based GPT-5.3 Codex use cases across engineering, product, design, and data workflows." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="artifact-grid" aria-hidden="true"></div>
+  <div class="artifact-scanline" aria-hidden="true"></div>
+  <img class="artifact-hud artifact-hud--left" src="assets/artifacts/hud-corners.svg" alt="" aria-hidden="true" />
+  <img class="artifact-hud artifact-hud--right" src="assets/artifacts/hud-corners.svg" alt="" aria-hidden="true" />
+  <div class="spotlight spotlight--one" aria-hidden="true"></div>
+  <div class="spotlight spotlight--two" aria-hidden="true"></div>
+
+  <header class="site-header panel" data-reveal>
+    <a class="brand" href="./index.html">GPT-5.3 Codex</a>
+    <nav class="site-nav" aria-label="Primary">
+      <a class="nav-link" href="./index.html">Home</a>
+      <a class="nav-link" href="./evals.html">Evals</a>
+      <a class="nav-link is-active" href="./use-cases.html">Use Cases</a>
+      <a class="nav-link" href="./sources.html">Sources</a>
+      <a class="nav-link" href="./index.html#workflow">Workflow</a>
+    </nav>
+    <a class="chip" href="./evals.html">View Evals</a>
+  </header>
+
+  <main class="page-shell">
+    <section class="page-hero panel" data-reveal>
+      <div>
+        <p class="eyebrow">Role-Based Use Cases</p>
+        <h1>Where teams get practical leverage with GPT-5.3 Codex.</h1>
+        <p class="lead">
+          Each scenario maps a typical request to expected output and why this model helps under real delivery constraints.
+        </p>
+      </div>
+      <div class="media-frame">
+        <img src="assets/images/use-engineer.svg" alt="Abstract engineering workspace visual with layered code panes and signals" />
+        <div class="media-overlay" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <section class="section panel" data-reveal>
+      <div class="use-grid">
+        <article class="use-card">
+          <img class="use-thumb" src="assets/images/use-engineer.svg" alt="Software engineer workflow visual artifact" />
+          <h3>Software Engineer</h3>
+          <p><strong>Typical task:</strong> Debug failing flows, refactor modules, expand tests, and support PR review quality.</p>
+          <p><strong>Expected output:</strong> Focused diffs, root-cause notes, reproducible fixes, and regression-safe test updates.</p>
+          <p><strong>Why GPT-5.3-Codex helps:</strong> Strong code reasoning and practical multi-step execution across real repos.</p>
+        </article>
+
+        <article class="use-card">
+          <img class="use-thumb" src="assets/images/use-product.svg" alt="Product planning visual artifact with roadmap-style cards" />
+          <h3>Product Manager</h3>
+          <p><strong>Typical task:</strong> Convert broad requirements into scope, acceptance criteria, and delivery-ready tasks.</p>
+          <p><strong>Expected output:</strong> Structured PRDs, user stories, dependency mapping, and phased rollout plans.</p>
+          <p><strong>Why GPT-5.3-Codex helps:</strong> Fast synthesis with explicit tradeoffs and reduced ambiguity for engineering handoff.</p>
+        </article>
+
+        <article class="use-card">
+          <img class="use-thumb" src="assets/images/use-design-data.svg" alt="Design and frontend visual artifact with layout blocks and chart overlays" />
+          <h3>Designer / Frontend</h3>
+          <p><strong>Typical task:</strong> Build landing pages, iterate UI details, and refine behavior from screenshot feedback.</p>
+          <p><strong>Expected output:</strong> Polished HTML/CSS revisions, responsive fixes, and cleaner component structures.</p>
+          <p><strong>Why GPT-5.3-Codex helps:</strong> Quick implementation cycles with practical constraints and maintainable outputs.</p>
+        </article>
+
+        <article class="use-card">
+          <img class="use-thumb" src="assets/images/evals-console.svg" alt="Data and analytics visual artifact with benchmark style charts" />
+          <h3>Data Scientist / Analyst</h3>
+          <p><strong>Typical task:</strong> Analyze spreadsheets, summarize report trends, and inspect pipeline outcomes.</p>
+          <p><strong>Expected output:</strong> Structured summaries, anomaly callouts, and reproducible notes for stakeholders.</p>
+          <p><strong>Why GPT-5.3-Codex helps:</strong> Combines reasoning and automation-friendly formatting to accelerate analysis workflows.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer panel" data-reveal>
+    <p>GPT-5.3 Codex</p>
+    <small>Use-case scenario page • <span id="year"></span></small>
+  </footer>
+
+  <script>
+    (() => {
+      const yearNode = document.getElementById("year");
+      if (yearNode) yearNode.textContent = String(new Date().getFullYear());
+
+      const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      const revealItems = document.querySelectorAll("[data-reveal]");
+
+      if (reduceMotion) {
+        revealItems.forEach((item) => item.classList.add("is-visible"));
+      } else {
+        const revealObserver = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("is-visible");
+              revealObserver.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.18 });
+        revealItems.forEach((item) => revealObserver.observe(item));
+      }
+
+      if (!reduceMotion) {
+        const lights = document.querySelectorAll(".spotlight");
+        const onScroll = () => {
+          const y = window.scrollY;
+          lights.forEach((light, index) => {
+            const factor = index === 0 ? 0.05 : -0.036;
+            light.style.transform = `translate3d(0, ${y * factor}px, 0)`;
+          });
+        };
+        onScroll();
+        window.addEventListener("scroll", onScroll, { passive: true });
+      }
+    })();
+  </script>
+</body>
+</html>

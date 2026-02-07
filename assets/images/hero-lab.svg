@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">OpenAI-adjacent hero visual</title>
+  <desc id="desc">Abstract research-lab inspired scene with geometric arcs, node links, and console bars.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0A101B"/>
+      <stop offset="60%" stop-color="#0E1F34"/>
+      <stop offset="100%" stop-color="#0A1424"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="20%" cy="15%" r="65%">
+      <stop offset="0%" stop-color="#25D9C2" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#25D9C2" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="85%" cy="80%" r="50%">
+      <stop offset="0%" stop-color="#7DE8FF" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#7DE8FF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#glowA)"/>
+  <rect width="1600" height="900" fill="url(#glowB)"/>
+  <g opacity="0.2" stroke="#7AA8D4" stroke-width="1">
+    <path d="M0 140H1600M0 260H1600M0 380H1600M0 500H1600M0 620H1600M0 740H1600"/>
+    <path d="M140 0V900M320 0V900M500 0V900M680 0V900M860 0V900M1040 0V900M1220 0V900M1400 0V900"/>
+  </g>
+  <g fill="none" stroke-linecap="round">
+    <path d="M170 590C330 520 420 350 620 350C820 350 910 570 1120 570C1290 570 1360 450 1510 370" stroke="#2DDDC6" stroke-opacity="0.7" stroke-width="4"/>
+    <path d="M120 640C290 640 360 470 570 470C760 470 860 700 1070 700C1270 700 1360 550 1500 550" stroke="#8BEFFF" stroke-opacity="0.5" stroke-width="3"/>
+  </g>
+  <g>
+    <rect x="180" y="170" width="430" height="230" rx="14" fill="#0D1B2F" fill-opacity="0.85" stroke="#4E6C8B" stroke-opacity="0.45"/>
+    <rect x="220" y="220" width="350" height="14" rx="7" fill="#1FD5BF" fill-opacity="0.45"/>
+    <rect x="220" y="252" width="290" height="10" rx="5" fill="#BDE7FF" fill-opacity="0.35"/>
+    <rect x="220" y="275" width="250" height="10" rx="5" fill="#BDE7FF" fill-opacity="0.26"/>
+    <rect x="220" y="317" width="140" height="38" rx="9" fill="#25D9C2" fill-opacity="0.22" stroke="#25D9C2" stroke-opacity="0.45"/>
+  </g>
+  <g>
+    <circle cx="1160" cy="280" r="150" fill="#0D1B2F" fill-opacity="0.8" stroke="#5F7C9A" stroke-opacity="0.45"/>
+    <circle cx="1160" cy="280" r="108" fill="none" stroke="#2DDDC6" stroke-opacity="0.45" stroke-dasharray="8 8"/>
+    <circle cx="1160" cy="280" r="64" fill="none" stroke="#8BEFFF" stroke-opacity="0.45"/>
+    <circle cx="1160" cy="280" r="8" fill="#25D9C2"/>
+  </g>
+  <g fill="#CDEBFF">
+    <circle cx="640" cy="350" r="8"/>
+    <circle cx="1118" cy="570" r="8"/>
+    <circle cx="1510" cy="370" r="7"/>
+  </g>
+</svg>

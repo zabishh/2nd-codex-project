@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">OpenAI-adjacent design and data visual</title>
+  <desc id="desc">Abstract blend of layout wireframes and analytic charts in a dark research style.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0A121F"/>
+      <stop offset="100%" stop-color="#10213A"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <g opacity="0.18" stroke="#81A8CF" stroke-width="1">
+    <path d="M0 110H1600M0 220H1600M0 330H1600M0 440H1600M0 550H1600M0 660H1600M0 770H1600"/>
+  </g>
+  <rect x="140" y="120" width="1320" height="660" rx="20" fill="#0D1F36" fill-opacity="0.88" stroke="#607F9D" stroke-opacity="0.42"/>
+  <g>
+    <rect x="200" y="190" width="520" height="520" rx="14" fill="#112845" stroke="#5F7F9C" stroke-opacity="0.4"/>
+    <rect x="240" y="240" width="440" height="70" rx="10" fill="#173556"/>
+    <rect x="240" y="330" width="210" height="160" rx="10" fill="#193A5E"/>
+    <rect x="470" y="330" width="210" height="160" rx="10" fill="#193A5E"/>
+    <rect x="240" y="510" width="440" height="160" rx="10" fill="#173556"/>
+    <g fill="#CFEAFF">
+      <circle cx="268" cy="275" r="5"/>
+      <circle cx="292" cy="275" r="5"/>
+      <circle cx="316" cy="275" r="5"/>
+    </g>
+  </g>
+  <g>
+    <rect x="770" y="190" width="630" height="240" rx="14" fill="#112845" stroke="#5F7F9C" stroke-opacity="0.4"/>
+    <rect x="810" y="238" width="240" height="12" rx="6" fill="#BEE8FF" fill-opacity="0.4"/>
+    <rect x="810" y="272" width="550" height="14" rx="7" fill="#203E60"/>
+    <rect x="810" y="272" width="370" height="14" rx="7" fill="#2ADCC6" fill-opacity="0.68"/>
+    <rect x="810" y="304" width="550" height="14" rx="7" fill="#203E60"/>
+    <rect x="810" y="304" width="442" height="14" rx="7" fill="#89EEFF" fill-opacity="0.56"/>
+    <rect x="810" y="336" width="550" height="14" rx="7" fill="#203E60"/>
+    <rect x="810" y="336" width="324" height="14" rx="7" fill="#2ADCC6" fill-opacity="0.58"/>
+  </g>
+  <g>
+    <rect x="770" y="470" width="630" height="240" rx="14" fill="#112845" stroke="#5F7F9C" stroke-opacity="0.4"/>
+    <path d="M810 650C900 650 915 560 1005 560C1095 560 1110 690 1200 690C1268 690 1320 630 1360 590" stroke="#2ADCC6" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <path d="M810 686C910 686 915 605 1015 605C1115 605 1120 730 1220 730C1285 730 1330 690 1360 662" stroke="#89EEFF" stroke-opacity="0.7" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <g fill="#D7F1FF">
+      <circle cx="1005" cy="560" r="6"/>
+      <circle cx="1200" cy="690" r="6"/>
+      <circle cx="1360" cy="590" r="6"/>
+    </g>
+  </g>
+</svg>

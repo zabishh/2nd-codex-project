@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">OpenAI-adjacent product use-case visual</title>
+  <desc id="desc">Abstract planning canvas with cards, milestones, and decision flow lines.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B121F"/>
+      <stop offset="100%" stop-color="#0E1B2D"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <g opacity="0.16" stroke="#7DA4CC" stroke-width="1">
+    <path d="M0 120H1600M0 240H1600M0 360H1600M0 480H1600M0 600H1600M0 720H1600M0 840H1600"/>
+    <path d="M140 0V900M320 0V900M500 0V900M680 0V900M860 0V900M1040 0V900M1220 0V900M1400 0V900"/>
+  </g>
+  <rect x="130" y="120" width="1340" height="660" rx="20" fill="#0C1D33" fill-opacity="0.88" stroke="#5C7D9C" stroke-opacity="0.4"/>
+  <g>
+    <rect x="190" y="190" width="360" height="170" rx="14" fill="#122A46" stroke="#62809D" stroke-opacity="0.42"/>
+    <rect x="210" y="220" width="180" height="12" rx="6" fill="#BEE8FF" fill-opacity="0.42"/>
+    <rect x="210" y="252" width="300" height="10" rx="5" fill="#D9EEFF" fill-opacity="0.28"/>
+    <rect x="210" y="276" width="260" height="10" rx="5" fill="#D9EEFF" fill-opacity="0.22"/>
+    <rect x="210" y="304" width="120" height="34" rx="8" fill="#25D9C2" fill-opacity="0.24" stroke="#25D9C2" stroke-opacity="0.42"/>
+  </g>
+  <g>
+    <rect x="620" y="190" width="360" height="170" rx="14" fill="#122A46" stroke="#62809D" stroke-opacity="0.42"/>
+    <rect x="640" y="220" width="180" height="12" rx="6" fill="#BEE8FF" fill-opacity="0.42"/>
+    <rect x="640" y="252" width="300" height="10" rx="5" fill="#D9EEFF" fill-opacity="0.28"/>
+    <rect x="640" y="276" width="260" height="10" rx="5" fill="#D9EEFF" fill-opacity="0.22"/>
+    <rect x="640" y="304" width="120" height="34" rx="8" fill="#25D9C2" fill-opacity="0.24" stroke="#25D9C2" stroke-opacity="0.42"/>
+  </g>
+  <g>
+    <rect x="1050" y="190" width="360" height="170" rx="14" fill="#122A46" stroke="#62809D" stroke-opacity="0.42"/>
+    <rect x="1070" y="220" width="180" height="12" rx="6" fill="#BEE8FF" fill-opacity="0.42"/>
+    <rect x="1070" y="252" width="300" height="10" rx="5" fill="#D9EEFF" fill-opacity="0.28"/>
+    <rect x="1070" y="276" width="260" height="10" rx="5" fill="#D9EEFF" fill-opacity="0.22"/>
+    <rect x="1070" y="304" width="120" height="34" rx="8" fill="#25D9C2" fill-opacity="0.24" stroke="#25D9C2" stroke-opacity="0.42"/>
+  </g>
+  <g fill="none" stroke-linecap="round">
+    <path d="M550 275H620" stroke="#2ADCC6" stroke-opacity="0.7" stroke-width="3"/>
+    <path d="M980 275H1050" stroke="#2ADCC6" stroke-opacity="0.7" stroke-width="3"/>
+  </g>
+  <g fill="#D8F0FF">
+    <circle cx="550" cy="275" r="5"/>
+    <circle cx="620" cy="275" r="5"/>
+    <circle cx="980" cy="275" r="5"/>
+    <circle cx="1050" cy="275" r="5"/>
+  </g>
+  <g>
+    <rect x="190" y="420" width="1220" height="300" rx="14" fill="#10233D" stroke="#5C7D9C" stroke-opacity="0.38"/>
+    <path d="M230 640C350 640 360 550 480 550C600 550 610 690 730 690C850 690 860 575 980 575C1100 575 1110 650 1230 650C1290 650 1330 620 1370 600" stroke="#2ADCC6" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <path d="M230 680C360 680 360 600 490 600C620 600 620 740 750 740C880 740 880 615 1010 615C1140 615 1140 700 1270 700C1320 700 1350 680 1370 670" stroke="#88EEFF" stroke-opacity="0.65" stroke-width="3" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>

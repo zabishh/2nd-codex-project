@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">OpenAI-adjacent engineer use-case visual</title>
+  <desc id="desc">Abstract coding workspace with layered panes and command-like glyphs.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0A0F1A"/>
+      <stop offset="100%" stop-color="#0E1D33"/>
+    </linearGradient>
+    <linearGradient id="pane" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#102842"/>
+      <stop offset="100%" stop-color="#0D1E33"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <g opacity="0.2" stroke="#789FC6" stroke-width="1">
+    <path d="M0 150H1600M0 300H1600M0 450H1600M0 600H1600M0 750H1600"/>
+  </g>
+  <rect x="130" y="130" width="1340" height="640" rx="20" fill="#0C1C31" fill-opacity="0.88" stroke="#597A99" stroke-opacity="0.42"/>
+  <rect x="180" y="190" width="620" height="520" rx="14" fill="url(#pane)" stroke="#557796" stroke-opacity="0.36"/>
+  <rect x="840" y="190" width="580" height="240" rx="14" fill="url(#pane)" stroke="#557796" stroke-opacity="0.36"/>
+  <rect x="840" y="470" width="580" height="240" rx="14" fill="url(#pane)" stroke="#557796" stroke-opacity="0.36"/>
+  <g fill="#CBEAFF">
+    <circle cx="220" cy="230" r="5"/>
+    <circle cx="246" cy="230" r="5"/>
+    <circle cx="272" cy="230" r="5"/>
+  </g>
+  <g>
+    <rect x="220" y="274" width="390" height="10" rx="5" fill="#1ED8C1" fill-opacity="0.6"/>
+    <rect x="220" y="302" width="520" height="10" rx="5" fill="#BFE8FF" fill-opacity="0.35"/>
+    <rect x="220" y="330" width="470" height="10" rx="5" fill="#BFE8FF" fill-opacity="0.3"/>
+    <rect x="220" y="358" width="420" height="10" rx="5" fill="#BFE8FF" fill-opacity="0.25"/>
+  </g>
+  <g>
+    <path d="M220 470H740" stroke="#2ADDC6" stroke-opacity="0.44" stroke-width="2" stroke-dasharray="6 7"/>
+    <path d="M220 535H740" stroke="#2ADDC6" stroke-opacity="0.3" stroke-width="2" stroke-dasharray="6 7"/>
+    <path d="M220 600H740" stroke="#2ADDC6" stroke-opacity="0.25" stroke-width="2" stroke-dasharray="6 7"/>
+  </g>
+  <g>
+    <rect x="880" y="236" width="250" height="12" rx="6" fill="#BFE8FF" fill-opacity="0.35"/>
+    <rect x="880" y="270" width="500" height="14" rx="7" fill="#203E60"/>
+    <rect x="880" y="270" width="360" height="14" rx="7" fill="#24D9C2" fill-opacity="0.64"/>
+    <rect x="880" y="304" width="500" height="14" rx="7" fill="#203E60"/>
+    <rect x="880" y="304" width="425" height="14" rx="7" fill="#86EEFF" fill-opacity="0.55"/>
+  </g>
+  <g>
+    <rect x="880" y="516" width="250" height="12" rx="6" fill="#BFE8FF" fill-opacity="0.35"/>
+    <path d="M880 570C960 570 990 530 1070 530C1150 530 1180 620 1260 620C1320 620 1350 590 1400 560" stroke="#24D9C2" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <path d="M880 616C970 616 980 570 1070 570C1160 570 1170 660 1260 660C1330 660 1360 630 1400 610" stroke="#88EEFF" stroke-opacity="0.7" stroke-width="3" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>
